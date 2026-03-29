@@ -1,0 +1,82 @@
+# =========================
+# LaTeX intermediate files
+# =========================
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.brf
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+*.nav
+*.snm
+*.vrb
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.ist
+*.loa
+*.maf
+*.mtc
+*.mtc0
+*.pyg
+*.thm
+
+# =========================
+# TeXStudio / editor temp files
+# =========================
+*.bak
+*.swp
+*.tmp
+*~
+.#*
+*.orig
+
+# =========================
+# Latexmk / arara / cache
+# =========================
+_latexmk
+latex.out/
+auto/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Optional: build folders
+# =========================
+build/
+out/
+output/
+dist/
+
+# =========================
+# Keep source files
+# (no need to write anything here,
+# this section is just for clarity)
+# =========================
+# *.tex
+# *.bib
+# *.cls
+# *.sty
+# *.png
+# *.jpg
+# *.pdf

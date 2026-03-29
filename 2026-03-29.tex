@@ -1,0 +1,91 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+
+% ==================== 基础宏包 ====================
+\usepackage[left=2.2cm,right=2.2cm,top=2.2cm,bottom=2.2cm]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{tcolorbox}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{pifont}
+
+% ==================== 超链接设置 ====================
+\hypersetup{
+	colorlinks=true,
+	linkcolor=blue,
+	urlcolor=blue,
+	citecolor=blue
+}
+
+% ==================== 行距 ====================
+\setstretch{1.2}
+
+% ==================== 页眉页脚 ====================
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{科研日常记录}
+\fancyhead[R]{\today}
+\fancyfoot[C]{\thepage}
+
+% ==================== 标题格式 ====================
+\titleformat{\section}{\Large\bfseries\color{blue!60!black}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{blue!50!black}}{\thesubsection}{0.8em}{}
+
+% ==================== 自定义符号 ====================
+\newcommand{\todo}{\ding{113}}      % 空方框
+\newcommand{\done}{\ding{51}}       % 对勾
+\newcommand{\doing}{\ding{108}}     % 小标记，可表示进行中
+
+% ==================== 自定义环境 ====================
+\newtcolorbox{mybox}[1]{
+	colback=blue!3,
+	colframe=blue!45!black,
+	title=#1,
+	fonttitle=\bfseries,
+	arc=2mm
+}
+
+% ==================== 文档开始 ====================
+\begin{document}
+	
+	\begin{center}
+		{\LARGE \textbf{每日科研记录模板}} \\[0.5em]
+		{\large Daily Research Log Template}
+	\end{center}
+	
+	\vspace{1em}
+	
+	% ==================== 基本信息 ====================
+	\begin{mybox}{基本信息}
+		\begin{tabular}{>{\bfseries}p{3cm} p{11cm}}
+			日期： & 2026年03月29日 \\[0.4em]
+			今日主题： & WaveCloudNet 论文修改 / 实验整理 / 云检测代码调试 \\[0.4em]
+			当前阶段： & 论文撰写 / 补充实验阶段  \\[0.4em]
+		\end{tabular}
+	\end{mybox}
+	
+	% ==================== 今日核心目标 ====================
+	\section{今日进展}
+	\begin{itemize}[leftmargin=2em]
+		\item \todo\ 目标1：完成论文方法部分一节的修改
+		\item \todo\ 目标2：绘制了数据集示意图
+		\item \todo\ 目标3：提交今日版本到 GitHub
+	\end{itemize}
+	
+	
+	% ==================== 待做事项 ====================
+	\section{待做事项（To-do List）}
+
+	\begin{itemize}[leftmargin=2em]
+		\item \todo\ CNLM与FDEB的方法和图片部分需要对应上。
+		\item \todo\ 重新整理Sen2\_old权重，重新推演绘制注意力图（替换实验部分以及损失消融实验部分的注意力图）。
+		\item \todo\ 整理同一拉伸条件下的Sen2\_New算法进行模块化消融实验的结果，进一步说明FDEB以及CNLM模块的用途，避免审稿人追问。
+		\item \todo\ 整理Sen2\_New数据的云掩膜以及将我们算法给的云掩膜进行绘制，计算miou，并且训练一些比较简单的基础模型（U-net）进行比较，验证我们算法给出的准确性。
+	\end{itemize}
+
+\end{document}
